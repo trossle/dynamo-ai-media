@@ -79,3 +79,13 @@ glow background: `python3 /home/claude/batch1/story_image.py post.jpg post-story
 - Channel has Standard + Intermediate features; Advanced is pending (needs video verification), so links in
   descriptions are not clickable: write "dynamoasi.com/app" as plain text.
 - upload_video can return "rate-limited" for hours, then work. Retry a few hours later; don't loop.
+
+## Narration: ElevenLabs (from 29 Nov 2026, Arnav's choice)
+- Story reels are narrated with ElevenLabs, not Kokoro: voice "Warm, Grounded Storyteller" (MFZUKuGQUsGJPQjTS4wC), model eleven_v4,
+  generated with the ElevenLabs connector (creative_create_flow, then creative_generate_speech). Use light tags: [intrigued] [confident] [warmly] [short pause].
+- Pronunciation: write the brand as "Dye-nuh-mo A.I." in the voiceover text (the voice otherwise says "dee-NAH-mo"). Write numbers as words.
+- Getting the audio out (the workspace can't reach ElevenLabs): call creative_get_generations for the take's full_res_url, write
+  "vo/<name>.mp3 <url>" lines into fetch/jobs.txt and push; the GitHub Action fetch-media downloads them into fetch/out/ within ~30 s. git pull.
+- Timing: run ffmpeg silencedetect (noise=-38dB:d=0.18) in creative_execute_sandbox on the take, map the speech spans to the script lines
+  in segs_el.json (see studio/reel19 or reel20), then python3 el_vo.py <dir> segs_el.json and tl_el.py (instead of vo.py/tl.py).
+  music.py then writes a music-only mix.wav; storyfinal.sh makes the video; mix the voiceover in with the ffmpeg chain in CONTENT-LOG (29 Nov).

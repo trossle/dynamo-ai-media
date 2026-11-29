@@ -28,3 +28,9 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - Regular reels: "How many rings" (Ring 1) 27 Nov 9 PM; "Sunday" 28 Nov 9 PM (scheduled in Buffer 26 Nov 1:46 PM).
 - Posts: "₹8,000 = 2,000 min + 200 free" 27 Nov 1 PM (+ story 1:30); "4 myths about AI receptionists" 28 Nov 1 PM (+ story 1:30).
 - Next batch needed from 29 Nov.
+
+## 29-30 Nov 2026 (approved and scheduled 29 Nov)
+- 29 Nov: post "Buy minutes once. They never expire." (4:30 PM, moved from 1 PM), story 5:00 PM, story reel "Why we say Hello" (Bell's "Ahoy" vs Edison's 1877 "Hello", hello girls) 7 PM, reel "Lunch hour" (analog clock 1-2 PM, 3 example calls) 9 PM.
+- 30 Nov: post "Every call, already in your sheet." (example Google Sheet), story 1:30 PM, story reel "Reuters started with pigeons" (1850 Aachen-Brussels gap) 7 PM, reel "In a meeting" (DND phone, team alert summary) 9 PM.
+- First batch narrated with ElevenLabs (Warm, Grounded Storyteller). Final VO mix: VO peak to -3.1 dB, highpass 75, EQ +2 dB @3.2k, acompressor -20 dB 3:1, adelay 250 ms, amix with music track, loudnorm -14 LUFS.
+- YouTube Shorts: rate-limited at 4:10 PM on 29 Nov; retry scheduled for 6 PM.
