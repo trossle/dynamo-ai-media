@@ -263,7 +263,6 @@ for p in pages:
             {"@type": "Organization", "@id": SITE + "/#org", "name": "Dynamo AI", "url": SITE + "/",
              "logo": logo, "description": "AI calling agent for Indian businesses.",
              "sameAs": ["https://www.instagram.com/dynamo.asi"],
-             "founder": {"@type": "Person", "name": "Arnav Gupta", "jobTitle": "Founder"},
              "parentOrganization": {"@type": "Organization", "name": "Dynamo Electric Vehicle", "url": "https://dynamoindia.com/"},
              "contactPoint": {"@type": "ContactPoint", "telephone": "+91-95096-84181", "contactType": "sales",
                               "areaServed": "IN", "availableLanguage": ["Hindi", "English"]}},
@@ -277,7 +276,7 @@ for p in pages:
         else:
             todo.append("index.html: could not read the FAQ section, so no FAQ schema was added")
         h = upsert_block(h, "schema", jsonld({"@context": "https://schema.org", "@graph": graph}))
-        done.append("index.html: added company schema (Dynamo AI, founder Arnav Gupta, part of Dynamo Electric Vehicle, Instagram, WhatsApp number)")
+        done.append("index.html: added company schema (Dynamo AI, part of Dynamo Electric Vehicle, Instagram, WhatsApp number)")
     else:
         title = h1_text(h) or get_title(h).split("·")[0].split("|")[0].strip() or name
         crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
