@@ -33,4 +33,4 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - 29 Nov: post "Buy minutes once. They never expire." (4:30 PM, moved from 1 PM), story 5:00 PM, story reel "Why we say Hello" (Bell's "Ahoy" vs Edison's 1877 "Hello", hello girls) 7 PM, reel "Lunch hour" (analog clock 1-2 PM, 3 example calls) 9 PM.
 - 30 Nov: post "Every call, already in your sheet." (example Google Sheet), story 1:30 PM, story reel "Reuters started with pigeons" (1850 Aachen-Brussels gap) 7 PM, reel "In a meeting" (DND phone, team alert summary) 9 PM.
 - First batch narrated with ElevenLabs (Warm, Grounded Storyteller). Final VO mix: VO peak to -3.1 dB, highpass 75, EQ +2 dB @3.2k, acompressor -20 dB 3:1, adelay 250 ms, amix with music track, loudnorm -14 LUFS.
-- YouTube Shorts: rate-limited at 4:10 PM on 29 Nov; retry scheduled for 6 PM.
+- YouTube Shorts: rate-limited at 4:10 PM and again on the 6 PM retry (29 Nov). Asked Arnav to upload both from YouTube Studio: Story-Hello.mp4 (29 Nov 7 PM) and Story-Reuters-Pigeons.mp4 (30 Nov 7 PM), files in 2026-11-29/ and 2026-11-30/.
