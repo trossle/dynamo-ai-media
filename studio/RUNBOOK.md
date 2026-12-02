@@ -1,8 +1,9 @@
 # Dynamo AI content studio: runbook
 
 Every 2 days a scheduled run makes the next 2 days of Instagram content for **@dynamo.asi**,
-sends it to Arnav for approval, and only after he replies "approve" uploads and schedules it.
-**Never publish or schedule anything Arnav has not approved in that run.**
+schedules it itself and then tells Arnav what was scheduled (changed 2 Dec 2026 at Arnav's request: fully automatic,
+no approval step). A batch never starts earlier than tomorrow. Don't use AI video generation for Dynamo AI posts:
+ElevenLabs credits are shared with the Priya calling agent; narration only.
 
 ## What one batch contains (2 days)
 Per day, India time (Asia/Kolkata, +05:30):
@@ -57,10 +58,9 @@ studio/batch/build.py has 10 post layouts (statement, notif, chat, myth, number,
 studio/batch1/newposts.py shows custom layouts. Render at 1080x1350. Story version: the post at 920x1150 centred on the navy
 glow background: `python3 /home/claude/batch1/story_image.py post.jpg post-story.jpg`.
 
-## Approval and scheduling
-1. Put the 4 reels + 2 posts + 2 story images in /mnt/user-data/outputs, send them with SendUserFile,
-   then SendUserMessage with the schedule table and every caption, and ask Arnav to reply "approve". Also send a PushNotification.
-2. Stop and wait. Only after he approves (in this session), commit the files to this repo under YYYY-MM-DD/ folders and push
+## Scheduling (automatic)
+1. Look at every file's frames first. Tell Arnav afterwards (step 6): files via SendUserFile, schedule table + captions via SendUserMessage, PushNotification.
+2. Commit the files to this repo under YYYY-MM-DD/ folders and push
    (`git -c push.negotiate=true push`). Public file URL: https://raw.githubusercontent.com/trossle/dynamo-ai-media/main/<path>
 3. Buffer: organization 6ae5de4e3f9092c1fed1b798, Instagram channel 6af3861762b70b94b0e8dcec. create_post with
    mode customScheduled, dueAt "YYYY-MM-DDTHH:MM:00+05:30", schedulingType automatic,
@@ -74,6 +74,7 @@ glow background: `python3 /home/claude/batch1/story_image.py post.jpg post-story
    privacy_status private + publish_at at 7 PM IST, made_for_kids false, title ends with #shorts.
    If YouTube says rate-limited, wait and retry once; if it still fails, tell Arnav.
 5. Append the batch to studio/CONTENT-LOG.md and push.
+6. Tell Arnav what was scheduled (see step 1); he can delete anything in Buffer before it goes out.
 
 ## YouTube notes (25 Nov 2026)
 - Channel has Standard + Intermediate features; Advanced is pending (needs video verification), so links in
