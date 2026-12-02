@@ -34,3 +34,13 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - 30 Nov: post "Every call, already in your sheet." (example Google Sheet), story 1:30 PM, story reel "Reuters started with pigeons" (1850 Aachen-Brussels gap) 7 PM, reel "In a meeting" (DND phone, team alert summary) 9 PM.
 - First batch narrated with ElevenLabs (Warm, Grounded Storyteller). Final VO mix: VO peak to -3.1 dB, highpass 75, EQ +2 dB @3.2k, acompressor -20 dB 3:1, adelay 250 ms, amix with music track, loudnorm -14 LUFS.
 - YouTube Shorts: rate-limited at 4:10 PM and again on the 6 PM retry (29 Nov). Asked Arnav to upload both from YouTube Studio: Story-Hello.mp4 (29 Nov 7 PM) and Story-Reuters-Pigeons.mp4 (30 Nov 7 PM), files in 2026-11-29/ and 2026-11-30/.
+
+## 1-2 Dec 2026: nothing posted (batches made by the scheduled runs on 30 Nov and 2 Dec waited for approval in their own chats and were never approved)
+- From 2 Dec the scheduled task schedules batches itself (Arnav's request), never earlier than tomorrow.
+
+## 2-4 Dec 2026 (made and scheduled 2 Dec in chat, Arnav asked to post right away)
+- 2 Dec: post "The call ends. The follow-up is already sent." (WhatsApp follow-up example, Sharma Properties) 7 PM; reel "Your callers speak different languages" (Hindi / English / Tamil example calls) 9 PM.
+- 3 Dec: post "The doctor is with a patient. The phone still gets answered." (clinic) 1 PM + story 1:30 PM; story reel "The ship that never heard the Titanic" (SS Californian, Cyril Evans, Carpathia 58 miles, 705 rescued) 7 PM + YouTube Short 8L5ssr_1ONw; reel "COD confirmation call" 9 PM.
+- 4 Dec: post "Parents call after work. Your front desk has gone home." (coaching) 1 PM + story 1:30 PM; story reel "First 911 call answered with hello" (Haleyville, 16 Feb 1968, Fite to Bevill, red phone, built in < 1 week) 7 PM + YouTube Short ZVl-hfVPqT8; reel "Year-end offers are live. So is your phone." 9 PM.
+- YouTube uploads via Windsor worked again on 2 Dec. Older Shorts (Strowger, fire pole, Hello, Reuters) still not on YouTube unless Arnav uploaded them himself.
+- Next batch needed from 5 Dec (scheduled task runs 4 Dec 10:47 AM).
