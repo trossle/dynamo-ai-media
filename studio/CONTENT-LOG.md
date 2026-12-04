@@ -47,7 +47,7 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 ## 5-6 Dec 2026 (made and scheduled automatically 4 Dec, ~11:05 IST)
 - 5 Dec: post "5 questions to ask before you pick an AI calling agent" 1 PM + story 1:30 PM; story reel "India's first mobile call" (31 Jul 1995, Jyoti Basu in Kolkata to Sukh Ram in Delhi, Modi Telstra/Nokia, peak ₹16.80/min, incoming charged too; sources Business Standard 2020) 7 PM; reel "Showroom closed at 8. Test-drive calls didn't stop." (EV dealer example call) 9 PM.
 - 6 Dec: post "Your phone line, before and after Dynamo AI" 1 PM + story 1:30 PM; story reel "The red phone never existed" (Washington-Moscow hotline: Cuban Missile Crisis messages up to 12 h, line live 30 Aug 1963, teletype, "quick brown fox" test; source Smithsonian) 7 PM; reel "Same questions. All day." (diagnostic lab example calls) 9 PM.
-- Buffer: 6 items created 4 Dec (queue full at 10); 6 Dec 7 PM + 9 PM to be added 4 Dec 1:45 PM once today's post/story go out (send_later in that session).
-- YouTube Shorts: rate-limited at 11:05 on 4 Dec; one retry planned 1:45 PM.
+- Buffer: all 8 scheduled (6 at 11:05 on 4 Dec, the 6 Dec 7 PM + 9 PM at 1:46 PM once the queue had room).
+- YouTube Shorts: rate-limited at 11:05, uploaded on the 1:46 PM retry: 437Dqbi87no (5 Dec 7 PM), vJOVr9Su7pA (6 Dec 7 PM), private with publish_at.
 - Story reels built with studio/storylib.py (word timings straight from the ElevenLabs alignment, no silencedetect needed): studio/reel23, studio/reel24. Regular reels: studio/regreel/reg1205.py. Posts: studio/batch1/post1205.py.
 - Next batch needed from 7 Dec.
