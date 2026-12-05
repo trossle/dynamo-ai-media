@@ -51,3 +51,10 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - YouTube Shorts: rate-limited at 11:05, uploaded on the 1:46 PM retry: 437Dqbi87no (5 Dec 7 PM), vJOVr9Su7pA (6 Dec 7 PM), private with publish_at.
 - Story reels built with studio/storylib.py (word timings straight from the ElevenLabs alignment, no silencedetect needed): studio/reel23, studio/reel24. Regular reels: studio/regreel/reg1205.py. Posts: studio/batch1/post1205.py.
 - Next batch needed from 7 Dec.
+
+## 7-8 Dec 2026 (made and scheduled automatically 5 Dec, ~20:05 IST)
+- 7 Dec: post "Shop hours: 10 to 8. Phone hours: always." 1 PM + story 1:30 PM; story reel "Emma Nutt, first female telephone operator" (rude teenage boy operators in Boston; hired 1 Sep 1878 by Bell's Edwin Holmes Telephone Dispatch Co.; sister Stella hired hours later; 30+ years; sources Smithsonian, TIME, Wikipedia) 7 PM + YouTube Short 5pOplCUnBOA; reel "Please leave a message after the beep" (voicemail vs Dynamo AI example call) 9 PM.
+- 8 Dec: post "Got a question? Ask us on WhatsApp." (+91 95096 84181, example chat) 1 PM + story 1:30 PM; story reel "Pony Express lasted 18 months" (Apr 1860-Oct 1861, St. Joseph-Sacramento 1,800+ mi in ~10 days, horse every 10-15 mi, Lincoln's inaugural 7 d 17 h, telegraph 24 Oct 1861, ended 26 Oct; sources NPS, Library of Congress) 7 PM + YouTube Short BXKzf0l3Cos; reel "Your property ad went live at 6 PM" (real estate example night calls) 9 PM.
+- Buffer: 5 scheduled on 5 Dec (queue then full at 10). The 8 Dec 1:30 story, 7 PM story reel and 9 PM reel are set to be added by a follow-up in the same session on 6 Dec 1:40 PM IST, once slots free up.
+- Built with studio/reel25, studio/reel26 (words.txt = ElevenLabs word timings, loaded by studio/wordlines.py), studio/regreel/reg1207.py, studio/batch1/post1207.py.
+- Next batch needed from 9 Dec.
