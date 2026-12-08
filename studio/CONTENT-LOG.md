@@ -67,3 +67,16 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - ElevenLabs: 2 narrations cost ~1,244 credits; ~5,700 credits left until the reset on ~26 Dec (shared with the calling agent).
 - Word timings: studio/align.py (silence spans + syllable weighting, no extra credits). Built with studio/reel27, studio/reel28, studio/regreel/reg1209.py, studio/batch1/post1209.py, studio/finish.sh.
 - Next batch needed from 11 Dec.
+
+## FOLLOWER PUSH (from 8 Dec 2026): goal 10,000 followers (stretch 22 Dec, firm 7 Jan). Plan: Claude Docs "Dynamo AI: 30-day follower push".
+- New format rules: 2 reels a day (1 PM + 8 PM IST) + a save-worthy carousel at 6 PM every 2nd day. No story reels, sales reels, feed image posts or Instagram stories (Arnav moved the 8-10 Dec old-format items to Buffer drafts).
+- LinkDM live: no (CTA = "Follow @dynamo.asi for part 2" or a comment question).
+- Pipeline: studio/fp (fp.py engine: ElevenLabs line clips + HTML motion graphics + word-by-word captions; skit.py for Owner vs Telecaller). Voices: agent Anika jUjRbhZWoMK4aDciW36V, IVR Monika f1abxvIEijusskcPWE5x, customer Aarush PGnJCOJM679NpBwi71JI, owner Muzammil gZPpl1e8QStvSWfMhFum, telecaller "Neha" Saira vghiSqG5ezdhd8F3tKAD, narrator Adii xoIa9hP75TiOUbNcYvrL (eleven_v4, 1 take each). Audio fetched via fetch/jobs.txt -> fetch/out/vo/fp_*.mp3.
+
+### Run 8 Dec 2026 (~13:20 IST)
+- Followers: 398 (start 398). Reel median views (14 d): 66. No reel at 2x median within 24 h -> nothing to boost. Best: 911 story reel 174 views, 32% skip (history format, now dropped). Worst: lab reel 33 views/97% skip, "In a meeting" 35/96% skip (sales-style reels, already stopped).
+- Scheduled: 8 Dec 8 PM "IVR hell vs first ring" (Reel-IVR-vs-First-Ring); 9 Dec 1 PM "Owner vs Telecaller #1: Sunday"; 9 Dec 8 PM "Break our AI: comment the hardest call" (call-out; results reel needs a real recorded call from Arnav); 10 Dec 1 PM "Hot take: a missed call is not your staff's fault"; 10 Dec 6 PM carousel "7 lines that lose you a customer on the phone" (9 slides); 10 Dec 8 PM "Owner vs Telecaller #2: price kya hai" (comment YES/NO).
+- YouTube: 8 Dec Short not uploaded (Windsor daily limit already used by the morning run's 9 Dec story Short lI1uLOJrX9E).
+- ElevenLabs: this batch used ~1,795 credits; ~3,940 left until the ~26 Dec reset (shared with the calling agent). Keep scripts short.
+- studio/raw/ does not exist yet: AI or Human?, Break our AI results, One AI every language and Talk to it yourself are waiting on Arnav's recordings.
+- Next: 11 Dec needs 1 PM + 8 PM reels (carousel next on 12 Dec).
