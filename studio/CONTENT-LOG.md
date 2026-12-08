@@ -80,3 +80,8 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - ElevenLabs: this batch used ~1,795 credits; ~3,940 left until the ~26 Dec reset (shared with the calling agent). Keep scripts short.
 - studio/raw/ does not exist yet: AI or Human?, Break our AI results, One AI every language and Talk to it yourself are waiting on Arnav's recordings.
 - Next: 11 Dec needs 1 PM + 8 PM reels (carousel next on 12 Dec).
+
+## 8 Dec 2026 (new style)
+- LinkDM live: yes, keyword TRIAL (set up by Arnav).
+- Reel-Showroom-Call.mp4 (real-call template, hindi-4 demo call): Arnav posting as a trial reel on Instagram ~2:45 PM IST;
+  YouTube Short uploaded public, video id M2u_cAWrAuo. Old queue (story reels, image posts, old-style reels) dropped at Arnav's request.

@@ -1,3 +1,15 @@
+# READ FIRST (8 Dec 2026, overrides everything below)
+Arnav rejected the old reel styles (story reels, regreel motion graphics, image posts). **Every reel now uses the approved
+real-call template in studio/reel-template/ (read its README.md).** Approved example: 2026-12-08/Reel-Showroom-Call.mp4, look at
+its frames before building. Same look for skits and call-outs: dark navy grid, teal accent pill headline (max 2 lines), one stage
+card with real-looking UI, word-by-word captions, reactive tiles, Dynamo mark + wordmark in the header.
+- Demo calls ready to use (team demo calls, both voices allowed, see studio/raw/CONSENT.md); transcripts with word timings are in
+  studio/reel-template/tx/. Used so far: hindi-4 (showroom + WhatsApp). Next: hindi-1 (packers and movers), hindi-2 (real estate), hindi-3 (dealership).
+  Cut each call to its best 20-30 s; hook and CTA voiceover with ElevenLabs (Amit Gupta, BTNeCNdXniCSbjEac5vd, eleven_v4), about 360 credits a reel.
+- LinkDM live: yes, keyword TRIAL. Free plan has no auto-activate: remind Arnav to set LinkDM "Next Post" before each reel.
+- Arnav posts trial reels himself from the app. Buffer queue was cleared by Arnav on 8 Dec.
+- Use the Dynamo logo and Dynamo wordmark in everything. No Dynamo font file exists yet (asked Arnav for it); headlines are Poppins.
+
 # Dynamo AI content studio: runbook
 
 Every 2 days a scheduled run makes the next 2 days of Instagram content for **@dynamo.asi**,
