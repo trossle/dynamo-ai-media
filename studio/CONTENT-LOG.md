@@ -58,3 +58,12 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - Buffer: all 8 scheduled (5 on 5 Dec ~20:05 IST; the 8 Dec 1:30 PM story was in Buffer by 5 Dec 21:05; the 8 Dec 7 PM + 9 PM reels added 6 Dec 1:41 PM once slots freed). Story-link follow-ups set for 7 and 8 Dec at 1:08 PM IST.
 - Built with studio/reel25, studio/reel26 (words.txt = ElevenLabs word timings, loaded by studio/wordlines.py), studio/regreel/reg1207.py, studio/batch1/post1207.py.
 - Next batch needed from 9 Dec.
+
+## 9-10 Dec 2026 (made and scheduled automatically 8 Dec, ~11:00 IST)
+- 9 Dec: post "Press 1 for sales. Or just talk." (phone menu vs example Dynamo AI call) 1 PM + story 1:30 PM; story reel "Phone numbers exist because of measles" (Lowell, Mass., 1879; 200+ subscribers, 4 operators; Dr. Moses Greeley Parker suggested numbers so substitutes could learn fast; sources telephone-museum.org, richardhowe.com) 7 PM + YouTube Short lI1uLOJrX9E; reel "Please hold" (hold timer vs first-ring answer) 9 PM.
+- 10 Dec: post "One 3-minute call. ₹12 of call time." (example call checklist) 1 PM + story 1:30 PM; story reel "First text message: Merry Christmas" (3 Dec 1992, Neil Papworth from a computer to Vodafone's Richard Jarvis, Orbitel 901 ~2 kg, couldn't reply, 160 characters; sources Vodafone UK, NPR) 7 PM; reel "Your number is on all of these" (visiting card, shop board, Instagram ad, Google listing) 9 PM.
+- Buffer: 6 scheduled 8 Dec ~11:02 IST (queue then full at 10); the 10 Dec 7 PM + 9 PM reels to be added 8 Dec 1:40 PM IST once slots free (follow-up set). Story-link follow-ups set for 9 and 10 Dec at 1:08 PM IST.
+- YouTube: Windsor now allows 1 upload a day per team (resets midnight PT = 13:30 IST). 10 Dec Short (Story-First-Text.mp4) retry set for 9 Dec 1:45 PM IST.
+- ElevenLabs: 2 narrations cost ~1,244 credits; ~5,700 credits left until the reset on ~26 Dec (shared with the calling agent).
+- Word timings: studio/align.py (silence spans + syllable weighting, no extra credits). Built with studio/reel27, studio/reel28, studio/regreel/reg1209.py, studio/batch1/post1209.py, studio/finish.sh.
+- Next batch needed from 11 Dec.
