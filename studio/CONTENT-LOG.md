@@ -85,3 +85,16 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - LinkDM live: yes, keyword TRIAL (set up by Arnav).
 - Reel-Showroom-Call.mp4 (real-call template, hindi-4 demo call): Arnav posting as a trial reel on Instagram ~2:45 PM IST;
   YouTube Short uploaded public, video id M2u_cAWrAuo. Old queue (story reels, image posts, old-style reels) dropped at Arnav's request.
+
+### Run 9 Dec 2026 (~10:47-12:00 IST, daily run)
+- Followers: 398 (8 Dec: 398; target 10,000). Reel median views (14 d): ~56. Winner: Reel-Showroom-Call (8 Dec trial reel, real-call template) 286 views / 249 reach / 49.6% skip / 3 shares / 3 saves in ~20 h = ~5x median -> SCALE: 3 variations made (2 scheduled real-call reels + English-VO trial) and boost recommended. Worst: lab reel 33 views / 97% skip.
+- Buffer: Arnav had moved everything from 8 Dec (incl. the fp/ reels IVR, Sunday, Break, Hot take, Price and the 7-lines carousel) to drafts -> treated as rejected, not reused. Queue was empty; 8 items scheduled this run.
+- Scheduled: 9 Dec 1 PM Reel-Real-Call-Real-Estate (hindi-2, "The caller is an AI"); 9 Dec 6 PM carousel "5 WhatsApp replies after a missed call" (7 slides); 9 Dec 8 PM Reel-Real-Call-Packers-Movers (hindi-1, "No human on the line");
+  10 Dec 1 PM Reel-Press-1-or-Just-Talk (phone menu vs Dynamo AI, dramatization); 10 Dec 8 PM Reel-Owner-vs-Telecaller-Night-Calls (WhatsApp skit, dramatization);
+  11 Dec 1 PM Reel-Break-Our-AI-Challenge (comment game); 11 Dec 6 PM carousel "Price kya hai? 5 steps" (7 slides); 11 Dec 8 PM Reel-9-47-PM-Poll (comment 1/2/3).
+- Trial reels (sent to Arnav, not scheduled; files in trial/2026-12-09/): T1 English-VO version of the real-estate reel (LANGUAGE TEST vs the Hindi 1 PM reel), T2 "Would you spot the AI?" hook, T3 "No telecaller made this call" hook.
+- Language test: pending (compare T1 vs 9 Dec 1 PM reel 3-s hold/watch time next run).
+- YouTube: 9 Dec 8 PM Short not uploaded (Windsor daily limit already used today; resets 13:30 IST). 10/11 Dec Shorts still to upload (1 a day).
+- Kill rule: nothing new killed (old sales-style reels already stopped). Formats live: real call, phone menu vs AI, chat skit, Break our AI, poll.
+- ElevenLabs: ~3,100 credits used this run; ~26,400 left (account usage said 29,595 left at start).
+- Next run (10 Dec): giveaway launch reel for 12 Dec 1 PM (+ reminder 16 Dec, winners 19 Dec), 12 Dec 8 PM, carousel 13 Dec; check trial reels; Break our AI results need Arnav to place the top-comment call.

@@ -1,3 +1,8 @@
+# READ FIRST (9 Dec 2026): pipeline is now studio/rc (see its README). Formats built so far: real-call (Reel1), phone menu vs first ring (Ivr),
+# Owner vs Telecaller WhatsApp skit (Skit), Break our AI call-out (Break), 9:47 PM poll (Poll). Captions/headlines in simple English, voice in Hindi.
+# Never use hindi-3 / hindi-4 demo calls in new reels: they are Dynamo Electric Scooter / Dynamo EV calls (hard rule: never mention Dynamo EV).
+# hindi-1 and hindi-2 are both used (9 Dec). The prompt's daily task overrides the "every 2 days / story reels / posts" sections below.
+
 # READ FIRST (8 Dec 2026, overrides everything below)
 Arnav rejected the old reel styles (story reels, regreel motion graphics, image posts). **Every reel now uses the approved
 real-call template in studio/reel-template/ (read its README.md).** Approved example: 2026-12-08/Reel-Showroom-Call.mp4, look at
