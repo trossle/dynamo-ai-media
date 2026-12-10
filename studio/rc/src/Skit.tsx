@@ -103,7 +103,8 @@ const Captions: React.FC = () => {
 type Msg = {spk: string; text: string; t0: number; t1: number; clock: string; show: number; words: {w: string; t0: number; t1: number}[]};
 const msgs = (data as unknown as {msgs: Msg[]}).msgs;
 const mk = (spk: string, text: string, clock: string): Msg => ({spk, text, clock, t0: -2, t1: -1, show: -9, words: text.split(" ").map((w) => ({w, t0: -2, t1: -1}))});
-const OLD: Msg[] = [mk("O", "Is tomorrow's stock confirmed?", "6:58 PM"), mk("T", "Yes sir, all done. Leaving now 🙏", "7:02 PM")];
+const cfg = (data as unknown as {cfg: {biz: string; contact: string; div: string; clk1: string; clk2: string; old: string[][]}}).cfg;
+const OLD: Msg[] = cfg.old.map(([a, b, c]) => mk(a, b, c));
 const estH = (m: Msg) => Math.ceil(m.text.length / 21) * 47 + 66;
 const Bubble: React.FC<{m: Msg}> = ({m}) => {
   const {f, fps, t} = useT();
@@ -152,7 +153,7 @@ const ChatPhone: React.FC = () => {
               {/* header */}
               <div style={{position: "absolute", top: 0, left: 0, right: 0, height: 150, background: "#F6F5F3", borderBottom: "1px solid rgba(0,0,0,0.08)", zIndex: 4}}>
                 <div style={{position: "absolute", top: 18, left: 0, right: 0, height: 40, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 40px 0 50px", color: "#000", fontFamily: "Poppins"}}>
-                  <div style={{fontSize: 23, fontWeight: 600}}>{t < ev.call ? "10:49" : "11:52"}</div>
+                  <div style={{fontSize: 23, fontWeight: 600}}>{t < ev.call ? cfg.clk1 : cfg.clk2}</div>
                   <div style={{display: "flex", alignItems: "center", gap: 7}}>
                     <div style={{display: "flex", alignItems: "flex-end", gap: 2.5, height: 15}}>{[6, 9, 12, 15].map((h, i) => <div key={i} style={{width: 4, height: h, borderRadius: 1.2, background: "#000"}} />)}</div>
                     <div style={{fontSize: 16, fontWeight: 600}}>5G</div>
@@ -161,9 +162,9 @@ const ChatPhone: React.FC = () => {
                 </div>
                 <div style={{position: "absolute", top: 76, left: 20, right: 24, display: "flex", alignItems: "center", gap: 14, fontFamily: "Poppins"}}>
                   <svg width="18" height="30" viewBox="0 0 12 20" fill="none" stroke="#0A84FF" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M10 2L2 10l8 8" /></svg>
-                  <div style={{width: 54, height: 54, borderRadius: "50%", background: "linear-gradient(135deg,#9aa6b2,#5f6b78)", color: "#fff", fontSize: 26, fontWeight: 700, display: "flex", alignItems: "center", justifyContent: "center"}}>S</div>
+                  <div style={{width: 54, height: 54, borderRadius: "50%", background: "linear-gradient(135deg,#9aa6b2,#5f6b78)", color: "#fff", fontSize: 26, fontWeight: 700, display: "flex", alignItems: "center", justifyContent: "center"}}>{cfg.contact[0]}</div>
                   <div style={{flex: 1}}>
-                    <div style={{fontSize: 24, fontWeight: 600, color: "#111b21", lineHeight: 1.1}}>Sharma Sir</div>
+                    <div style={{fontSize: 24, fontWeight: 600, color: "#111b21", lineHeight: 1.1}}>{cfg.contact}</div>
                     <div style={{fontSize: 17, fontWeight: 500, color: "#667781"}}>{typingFor && typingFor.spk === "O" ? "typing…" : "online"}</div>
                   </div>
                   <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A84FF" strokeWidth="1.8"><path d="M3 7h12v10H3z M15 10.5l6-3.5v10l-6-3.5" /></svg>
@@ -174,7 +175,7 @@ const ChatPhone: React.FC = () => {
               {/* messages */}
               <div style={{position: "absolute", left: 0, right: 0, top: 150, bottom: 104, display: "flex", flexDirection: "column", justifyContent: "flex-end", overflow: "hidden", paddingBottom: 14}}>
                 <div style={{alignSelf: "center", background: "#fff", borderRadius: 10, padding: "5px 14px", fontSize: 16, fontWeight: 600, color: "#54656f", fontFamily: "Poppins", marginBottom: 8, boxShadow: "0 1px 1px rgba(0,0,0,0.1)"}}>Today</div>
-                <div style={{transform: `translateY(${shift}px)`}}>{OLD.map((m, i) => <Bubble key={"o" + i} m={m} />)}<div style={{alignSelf: "center", textAlign: "center", margin: "14px 0 4px"}}><span style={{background: "#fff", borderRadius: 10, padding: "5px 14px", fontSize: 16, fontWeight: 600, color: "#54656f", fontFamily: "Poppins"}}>10:47 PM</span></div>{vis.map((m, i) => <Bubble key={i} m={m} />)}</div>
+                <div style={{transform: `translateY(${shift}px)`}}>{OLD.map((m, i) => <Bubble key={"o" + i} m={m} />)}<div style={{alignSelf: "center", textAlign: "center", margin: "14px 0 4px"}}><span style={{background: "#fff", borderRadius: 10, padding: "5px 14px", fontSize: 16, fontWeight: 600, color: "#54656f", fontFamily: "Poppins"}}>{cfg.div}</span></div>{vis.map((m, i) => <Bubble key={i} m={m} />)}</div>
                 {typingFor && (
                   <div style={{display: "flex", justifyContent: typingFor.spk === "T" ? "flex-end" : "flex-start", padding: "10px 18px 0"}}>
                     <div style={{background: typingFor.spk === "T" ? "#D9FDD3" : "#fff", borderRadius: 18, padding: "14px 18px", display: "flex", gap: 6}}>
@@ -197,10 +198,10 @@ const ChatPhone: React.FC = () => {
                   <div style={{display: "flex", alignItems: "center", gap: 18}}>
                     <div style={{width: 76, height: 76, borderRadius: "50%", background: ans > 0.5 ? INK : "#34C759", border: ans > 0.5 ? `3px solid ${TEAL}` : "none", display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${t < ev.ans ? 1 + Math.sin(f / 2.5) * 0.06 : 1})`}}>{ans > 0.5 ? <Mark size={44} /> : <Phone size={40} color="#fff" />}</div>
                     <div style={{flex: 1}}>
-                      <div style={{fontSize: 19, fontWeight: 600, color: "rgba(255,255,255,0.6)"}}>Sharma Electronics</div>
+                      <div style={{fontSize: 19, fontWeight: 600, color: "rgba(255,255,255,0.6)"}}>{cfg.biz}</div>
                       <div style={{fontSize: 30, fontWeight: 700}}>{ans > 0.5 ? "Answered by Dynamo AI" : "Incoming call…"}</div>
                     </div>
-                    <div style={{fontSize: 26, fontWeight: 700, color: ans > 0.5 ? TEAL : "#34C759", fontVariantNumeric: "tabular-nums"}}>{ans > 0.5 ? `0:${String(csec).padStart(2, "0")}` : "11:52"}</div>
+                    <div style={{fontSize: 26, fontWeight: 700, color: ans > 0.5 ? TEAL : "#34C759", fontVariantNumeric: "tabular-nums"}}>{ans > 0.5 ? `0:${String(csec).padStart(2, "0")}` : cfg.clk2}</div>
                   </div>
                   <div style={{display: "flex", alignItems: "center", justifyContent: "center", gap: 6, height: 110, marginTop: 18, opacity: ans}}>
                     {Array.from({length: 34}).map((_, i) => { const h = 8 + Math.pow(env, 0.7) * 90 * (0.55 + hash(i, Math.floor(f / 2)) * 0.45);

@@ -9,6 +9,8 @@ import { Break } from "./Break";
 import brk from "./break.json";
 import { Poll } from "./Poll";
 import poll from "./poll.json";
+import { Give } from "./Give";
+import give from "./give.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -17,6 +19,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Ivr" component={Ivr} durationInFrames={ivr.frames} fps={30} width={1080} height={1920} />
       <Composition id="Skit" component={Skit} durationInFrames={skit.frames} fps={30} width={1080} height={1920} />
       <Composition id="Break" component={Break} durationInFrames={brk.frames} fps={30} width={1080} height={1920} />
+      <Composition id="Give" component={Give} durationInFrames={give.frames} fps={30} width={1080} height={1920} />
       <Composition id="Poll" component={Poll} durationInFrames={poll.frames} fps={30} width={1080} height={1920} />
     </>
   );

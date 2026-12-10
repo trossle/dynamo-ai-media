@@ -98,6 +98,6 @@ mix = voice + sfx + music; mix /= max(1, np.max(np.abs(mix)) / 0.95)
 sf.write('/home/claude/dai/rt/public/skit.wav', mix, SR)
 nf = int(TOTAL * FPS)
 o = [float(np.sqrt(np.mean(voice[int(f / FPS * SR):int((f + 1) / FPS * SR)] ** 2))) for f in range(nf)]; m = max(o) or 1
-data = dict(total=TOTAL, fps=FPS, frames=nf, beats=beats, ev=ev, msgs=msgs, groups=groups, envMix=[round(v / m, 3) for v in o])
+data = dict(cfg=dict(biz='Sharma Electronics', contact='Sharma Sir', div='10:47 PM', clk1='10:49', clk2='11:52', old=[['O', "Is tomorrow's stock confirmed?", '6:58 PM'], ['T', 'Yes sir, all done. Leaving now 🙏', '7:02 PM']]), total=TOTAL, fps=FPS, frames=nf, beats=beats, ev=ev, msgs=msgs, groups=groups, envMix=[round(v / m, 3) for v in o])
 json.dump(data, open('/home/claude/dai/rt/src/skit.json', 'w'), ensure_ascii=False)
 print('TOTAL', TOTAL, json.dumps(ev)); print([(mm['spk'], mm['show'], mm['t1']) for mm in msgs])
