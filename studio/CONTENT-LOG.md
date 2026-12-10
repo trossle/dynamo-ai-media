@@ -98,3 +98,15 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - Kill rule: nothing new killed (old sales-style reels already stopped). Formats live: real call, phone menu vs AI, chat skit, Break our AI, poll.
 - ElevenLabs: ~3,100 credits used this run; ~26,400 left (account usage said 29,595 left at start).
 - Next run (10 Dec): giveaway launch reel for 12 Dec 1 PM (+ reminder 16 Dec, winners 19 Dec), 12 Dec 8 PM, carousel 13 Dec; check trial reels; Break our AI results need Arnav to place the top-comment call.
+
+### Run 10 Dec 2026 (~10:47-11:20 IST, daily run)
+- Followers: 397 (9 Dec: 398; start 398; target 10,000). Reel median views (14 d, 22 reels): ~44. No reel at 2x median within 24 h -> no new boost. Best still Reel-Showroom-Call (8 Dec trial) 378 views / 47.6% skip / 3 shares / 5 saves. Last 24 h: 9 Dec 1 PM real-estate real call 48 views / 66.7% skip / 1 share (just above median); 9 Dec 8 PM packers real call 18 views / 76.5% skip (flop #1 for the feed real-call format; one more flop = drop for 2 weeks). 9 Dec carousel: 2 views.
+- Pattern: the only reel that travelled was posted as a TRIAL reel (non-follower distribution); feed reels to ~400 followers stay at 15-50 views. Recommend Arnav posts more as trials.
+- Trial reels T1-T3 (9 Dec): not visible in the Instagram API data yet (either not posted or trials aren't returned). Language test: still pending (no T1 numbers).
+- Scheduled: 12 Dec 1 PM Reel-Giveaway-Launch (new Give composition: incoming call -> "Answered by Dynamo AI" hero, prize card with 1,000 counter, entry steps, 18 Dec calendar; Reyaansh VO; comment game ending "Tag 2 business owners"); 12 Dec 8 PM Reel-Owner-vs-Telecaller-Saturday-Rush (Skit, Gupta Mobiles, 1:12 PM counter rush; dramatization). No carousel on 12 Dec (next 13 Dec).
+- Trial (sent to Arnav, not scheduled): trial/2026-12-10/Trial-4-Four-Missed-Calls-Hook.mp4 = same skit, hook "4 MISSED CALLS IN 1 HOUR" vs feed hook "WHO TAKES THE CALL?" (hook A/B).
+- YouTube: 10 Dec 8 PM Short uploaded kmctFeOjKHM (private, publish 10 Dec 8 PM IST). Still to upload: 11 Dec 8 PM (Poll), 12 Dec 8 PM (Saturday rush), 1 a day.
+- Buffer queue after this run: 7 scheduled (10 Dec x2, 11 Dec x3, 12 Dec x2).
+- ElevenLabs: ~710 credits used (giveaway VO 371 + 6 skit lines); ~26,400 left.
+- Pipeline: studio/rc/gw_build.py + src/Give.tsx (giveaway), s3_build.py (skit, arg a|b = hook variant); Skit.tsx now reads cfg (biz, contact, clocks, old messages) from skit.json.
+- Next run (11 Dec): carousel 13 Dec 6 PM, 13 Dec 1 PM + 8 PM reels; giveaway reminder reel 16 Dec, winners reel 19 Dec. hindi-1/hindi-2 already used; no new recordings in studio/raw, studio/broll or studio/screens.
