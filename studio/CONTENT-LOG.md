@@ -110,3 +110,17 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - ElevenLabs: ~710 credits used (giveaway VO 371 + 6 skit lines); ~26,400 left.
 - Pipeline: studio/rc/gw_build.py + src/Give.tsx (giveaway), s3_build.py (skit, arg a|b = hook variant); Skit.tsx now reads cfg (biz, contact, clocks, old messages) from skit.json.
 - Next run (11 Dec): carousel 13 Dec 6 PM, 13 Dec 1 PM + 8 PM reels; giveaway reminder reel 16 Dec, winners reel 19 Dec. hindi-1/hindi-2 already used; no new recordings in studio/raw, studio/broll or studio/screens.
+
+### Run 11 Dec 2026 (~10:48-11:50 IST, daily run)
+- LOOK: from 11 Dec every reel and carousel uses the dynamoasi.com website theme (Arnav's request). New pipeline: studio/rc2 (Ivr2.tsx + ivr2_build.py, carousel_1213.py). Items queued before 11 Dec (11-12 Dec) are still in the older navy look.
+- Followers: 397 (10 Dec: 397; start 398; target 10,000). Reel median views (14 d, 23 reels): 41.
+- SCALE: 10 Dec 1 PM "Press 1 or just talk" (IVR split screen) 139 views / 119 reach / 50% skip in ~22 h = 3.4x median -> 3 variations made this run (2 scheduled + trial) and boost recommended. Owner vs Telecaller night calls (10 Dec 8 PM) 74 views / 64.7% skip (1.8x, good, not boosted). An unscheduled reel "Who answers your business phone at 3 AM?" went out 11 Dec 00:34 IST (12 views, 80% skip) - not from this pipeline.
+- Worst: 9 Dec 8 PM packers real call 27 views / 76.9% skip. Kill rule: feed real-call reels (demo calls) now 1 clear flop + 1 near-median; not killed yet.
+- Scheduled: 13 Dec 1 PM Reel-Clinic-Caller-No-7 (IVR var: City Health Clinic menu + queue vs Sharma Clinic AI); 13 Dec 6 PM carousel "Is your phone menu losing callers? 6 fixes" (8 slides); 13 Dec 8 PM Reel-Service-Centre-Press-9 (IVR var: car service menu, "press 9 to repeat", 15-min wait vs Mehta Motors AI).
+- Trial (sent to Arnav, not scheduled): trial/2026-12-11/Trial-5-Who-Gets-The-Booking.mp4 = the winning Press-1 reel rebuilt in the website theme with a new hook "WHO GETS THE BOOKING?" (same audio).
+- Trial reels T1-T4: still not visible in the Instagram API data (not posted yet, or trials aren't returned). Language test (T1 English VO vs 9 Dec Hindi): still pending, no numbers.
+- YouTube: 11 Dec 8 PM Short (Reel-9-47-PM-Poll) uploaded guipnDDmI10, private, publish 11 Dec 8 PM IST. 12 Dec 8 PM (Saturday rush) and 13 Dec 8 PM still to upload (1 a day).
+- Buffer after this run: 8 scheduled (11 Dec x3, 12 Dec x2, 13 Dec x3).
+- ElevenLabs: 14 lines, ~566 credits (voices: Reyaansh hook/CTA, Monika menu, Anika agent, Aarush customer).
+- LinkDM live: yes, keyword TRIAL.
+- Next run (12 Dec): 14 Dec 1 PM + 8 PM reels (carousel next 15 Dec); giveaway reminder reel 16 Dec, winners reel 19 Dec. No new files in studio/raw, studio/broll, studio/screens.
