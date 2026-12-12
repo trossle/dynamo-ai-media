@@ -140,3 +140,14 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - fetch/jobs.txt: keep only the current day's lines (old signed URLs expire and fail the whole workflow).
 - LinkDM live: yes, keyword TRIAL.
 - Next run (13 Dec): 15 Dec 1 PM + 8 PM reels + 6 PM carousel; 16 Dec giveaway reminder reel (1 PM) + 8 PM; winners reel 19 Dec. No new files in studio/raw, studio/broll, studio/screens.
+
+### 12 Dec 2026 (~15:20-15:50 IST): queue remade in the website theme (Arnav's request)
+- Arnav: posts on @dynamo.asi didn't match dynamoasi.com; "remove everything scheduled, remake it in the website theme, and from now on everything in that theme only".
+- Why they were off: everything that posted up to 12 Dec 1 PM (and the 12 Dec 8 PM skit) was made 9-10 Dec in the old navy grid look; the 11-12 Dec rc2 "website theme" was only an approximation (dim teal, faint sun, gradient pill headline, vignette) and didn't match the site's hero.
+- Fix: studio/web/ (Web.tsx + carousel_web.py + README + reference/) copied from the live site's hero CSS: the five hero palettes, solid sun disc, glossy tray with pedestals, extruded headline, glass cards. rc2 Ivr2/Break2/Skit rebuilt on it. RUNBOOK top note + daily task prompt now require it.
+- Deleted the 6 scheduled Buffer posts and rescheduled the same scripts, audio and captions in the new look (files ending -Web):
+  12 Dec 8 PM Reel-Owner-vs-Telecaller-Saturday-Rush-Web (blue); 13 Dec 1 PM Reel-Clinic-Caller-No-7-Web (signature); 13 Dec 6 PM Carousel-Phone-Menu-Fixes-Web 1-8 (blue);
+  13 Dec 8 PM Reel-Service-Centre-Press-9-Web (teal); 14 Dec 1 PM Reel-Break-Our-AI-Haggle-Web (green); 14 Dec 8 PM Reel-Break-Our-AI-Angry-Customer-Web (blue).
+- Buffer after this: 6 scheduled (12 Dec x1, 13 Dec x3, 14 Dec x2).
+- YouTube: the 12 Dec 8 PM Short already uploaded (1RK48fc8WCo) is the old look (Windsor can't replace a video's file). Next uploads must use the -Web files: 13 Dec 8 PM = 2026-12-13/Reel-Service-Centre-Press-9-Web.mp4, 14 Dec 8 PM = 2026-12-14/Reel-Break-Our-AI-Angry-Customer-Web.mp4.
+- Files without -Web in 2026-12-0x/1x folders are the retired look; never reuse them.
