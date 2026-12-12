@@ -1,3 +1,11 @@
+# READ FIRST (12 Dec 2026, overrides every colour/theme note below): WEBSITE THEME ONLY
+Arnav: "everything must be in the theme and colours of the website, from now on". Every reel, carousel, trial reel and post
+is built with studio/web/ (Web.tsx for Remotion: WebStage + WebHeadline + WebCard + PALS; carousel_web.py for images).
+Read studio/web/README.md before building anything. No navy grid, no tiles, no vignette, no gradient pill behind headline words,
+no light backgrounds. The old "teal-blue only / navy #0B1B2E" brand colours and the reel-template look below are retired.
+Themed compositions: studio/rc2/Ivr2.tsx, Break2.tsx, Skit.tsx (+ Root_web.tsx). The 12-14 Dec queue was remade in this theme
+(files with -Web in the name); the older files in 2026-12-0x and 2026-12-1x folders are the retired look, don't reuse them.
+
 # READ FIRST (9 Dec 2026): pipeline is now studio/rc (see its README). Formats built so far: real-call (Reel1), phone menu vs first ring (Ivr),
 # Owner vs Telecaller WhatsApp skit (Skit), Break our AI call-out (Break), 9:47 PM poll (Poll). Captions/headlines in simple English, voice in Hindi.
 # Never use hindi-3 / hindi-4 demo calls in new reels: they are Dynamo Electric Scooter / Dynamo EV calls (hard rule: never mention Dynamo EV).

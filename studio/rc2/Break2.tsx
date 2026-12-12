@@ -2,6 +2,7 @@ import React from "react";
 import {AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
 import {loadFont} from "@remotion/fonts";
 import word from "./word.json";
+import {WebStage, WebHeadline, PALS, Pal, WIC} from "./Web";
 
 [500, 600, 700, 800].forEach((w) => loadFont({family: "Poppins", url: staticFile(`fonts/poppins-latin-${w}-normal.woff2`), weight: String(w)}));
 [400, 500, 600, 700].forEach((w) => loadFont({family: "Inter", url: staticFile(`fonts/inter-latin-${w}-normal.woff2`), weight: String(w)}));
@@ -66,56 +67,19 @@ const IC: Record<string, string> = {
   spark: "M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z",
 };
 
-/* ---------- background: teal glow, sun, orbits, tray, grain ---------- */
+const PalCtx = React.createContext<Pal>(PALS.signature);
 const Stage: React.FC = () => {
-  const d = React.useContext(Ctx); const {f, fps, t} = useT(); const ev = d.ev;
-  const e = d.envMix[Math.min(f, d.frames - 1)] || 0;
+  const d = React.useContext(Ctx); const pal = React.useContext(PalCtx); const {f, fps, t} = useT(); const ev = d.ev;
   const flare = sp(f, fps, ev.call - 0.3, 9) * (1 - sp(f, fps, ev.call + 0.8, 20));
   const hit = Math.max(0, 1 - Math.abs(t - ev.crack - 0.05) / 0.25);
   const phoneOut = sp(f, fps, ev.b - 0.2, 16);
-  const prog = t / d.total;
-  return (
-    <AbsoluteFill style={{background: BASE}}>
-      <AbsoluteFill style={{background: BG, transform: `scale(${1.04 + Math.sin(t / 2.4) * 0.02})`, filter: `saturate(${1 - hit * 0.5}) brightness(${1 + hit * 0.25})`}} />
-      <div style={{position: "absolute", left: 540 - 340, top: 600 - phoneOut * 60, width: 680, height: 680, borderRadius: "50%",
-        background: "radial-gradient(circle at 45% 40%, #6fe6f5 0%, #1fb7d8 38%, #138fb0 70%, rgba(19,143,176,0) 72%)",
-        boxShadow: `0 0 ${140 + flare * 170 + e * 40}px ${40 + flare * 60}px rgba(31,183,216,${0.45 + flare * 0.3})`, opacity: (0.55 + flare * 0.3) * (1 - phoneOut * 0.35)}} />
-      <svg width={1080} height={1920} style={{position: "absolute", inset: 0}}>
-        {[[540, 960, 520, 170, -8], [540, 990, 610, 230, 6], [540, 1010, 470, 120, 14]].map(([cx, cy, rx, ry, rot], i) => (
-          <ellipse key={i} cx={cx} cy={cy} rx={rx * (1 + hit * 0.06)} ry={ry} fill="none" stroke="rgba(255,255,255,.22)" strokeWidth={2} strokeDasharray="6 14"
-            strokeDashoffset={-f * (1 + i * 0.5)} transform={`rotate(${rot + Math.sin(t / 3 + i) * 2} ${cx} ${cy})`} />
-        ))}
-      </svg>
-      <div style={{position: "absolute", left: 60, top: 1352, width: 960, height: 170, borderRadius: "50%", opacity: 1 - phoneOut * 0.55,
-        background: "radial-gradient(ellipse at 50% 40%, #20262f 0%, #0b0e13 60%, #030406 100%)", boxShadow: "0 0 0 2px rgba(47,214,196,.35), 0 30px 80px rgba(0,0,0,.7), inset 0 6px 20px rgba(255,255,255,.06)"}} />
-      <AbsoluteFill style={{background: "radial-gradient(120% 80% at 50% 45%, transparent 60%, rgba(0,0,0,0.5))"}} />
-      <svg width={1080} height={1920} style={{position: "absolute", inset: 0, opacity: 0.09, mixBlendMode: "overlay"}}>
-        <filter id="gr"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={Math.floor(f / 2)} /></filter>
-        <rect width="100%" height="100%" filter="url(#gr)" />
-      </svg>
-      <div style={{position: "absolute", left: 0, top: 0, height: 7, width: `${prog * 100}%`, background: GRAD}} />
-    </AbsoluteFill>
-  );
+  return <WebStage pal={pal} prog={t / d.total} sunY={940 - phoneOut * 60} sunD={840} trayY={1290} trayH={260} trayOpacity={1 - phoneOut * 0.55} flare={flare} flash={hit}
+    discs={[WIC.wave, WIC.chat]} discY={1330 + phoneOut * 400} />;
 };
-
 const Headline: React.FC = () => {
-  const d = React.useContext(Ctx); const {f, fps, t} = useT();
-  let bi = 0; d.beats.forEach((b, i) => { if (t >= b.t) bi = i; });
-  const b = {...d.beats[bi], t: bi === 0 ? -0.5 : d.beats[bi].t};
-  const longest = Math.max(...b.head.map((l) => l.length)); const size = Math.min(104, 960 / (longest * 0.68));
+  const d = React.useContext(Ctx); const pal = React.useContext(PalCtx); const {f, t} = useT();
   const shake = t > d.ev.crack && t < d.ev.crack + 0.3 ? Math.sin(f * 2.7) * 10 * (1 - (t - d.ev.crack) / 0.3) : 0;
-  return (
-    <div key={bi} style={{position: "absolute", top: 140, left: 0, width: 1080, textAlign: "center", transform: `translateX(${shake}px)`}}>
-      <div style={{fontFamily: "Inter", fontSize: 34, fontWeight: 500, color: TXT2, opacity: sp(f, fps, b.t, 20), transform: `translateY(${(1 - sp(f, fps, b.t, 20)) * 20}px)`}}>{b.kicker}</div>
-      {b.head.map((line, li) => { const s = sp(f, fps, b.t + 0.08 + li * 0.09, 13);
-        return (<div key={li} style={{fontFamily: "Poppins", fontSize: size, fontWeight: 800, color: "#f2fbff", letterSpacing: "-0.035em", lineHeight: 1.08, marginTop: li ? 0 : 8, textTransform: "uppercase",
-          opacity: Math.min(1, s * 1.4), transform: `translateY(${(1 - s) * 60}px) scale(${0.9 + s * 0.1})`, textShadow: EXTRUDE}}>
-          {line.split(" ").map((w, wi) => { const isAcc = w.replace(/[“”]/g, "") === b.acc; const a = sp(f, fps, b.t + 0.35 + li * 0.09, 11);
-            return isAcc ? <span key={wi} style={{display: "inline-block", margin: "0 10px", padding: "0 20px", borderRadius: 20, background: GRAD, color: INK, textShadow: "none",
-              transform: `rotate(${-2.5 * a}deg) scale(${0.85 + a * 0.15})`, boxShadow: `0 12px 0 #0a3f45, 0 0 ${50 * a}px rgba(47,214,196,0.55)`}}>{w}</span> : <span key={wi} style={{display: "inline-block", margin: "0 10px"}}>{w}</span>; })}
-        </div>); })}
-    </div>
-  );
+  return <WebHeadline beats={d.beats} pal={pal} max={118} shake={shake} />;
 };
 
 const TAGS: Record<string, string> = {A: "NEHA · AI AGENT · REAL CALL", C: "CALLER · REAL CALL"};
@@ -309,8 +273,8 @@ const EndCard: React.FC = () => {
   );
 };
 
-export const Break2: React.FC<{data: D}> = ({data}) => (
-  <Ctx.Provider value={data}>
+export const Break2: React.FC<{data: D; pal?: string}> = ({data, pal = "green"}) => (
+  <Ctx.Provider value={data}><PalCtx.Provider value={PALS[pal]}>
     <AbsoluteFill>
       <Stage />
       <div style={{position: "absolute", top: 62, left: 60, right: 60, display: "flex", justifyContent: "space-between", alignItems: "center"}}>
@@ -324,5 +288,5 @@ export const Break2: React.FC<{data: D}> = ({data}) => (
       <Captions />
       <Audio src={staticFile(`${data.id}.wav`)} />
     </AbsoluteFill>
-  </Ctx.Provider>
+  </PalCtx.Provider></Ctx.Provider>
 );
