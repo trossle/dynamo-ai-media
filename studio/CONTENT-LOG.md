@@ -124,3 +124,19 @@ check the live grid (Windsor instagram connector, get_data on media) before reus
 - ElevenLabs: 14 lines, ~566 credits (voices: Reyaansh hook/CTA, Monika menu, Anika agent, Aarush customer).
 - LinkDM live: yes, keyword TRIAL.
 - Next run (12 Dec): 14 Dec 1 PM + 8 PM reels (carousel next 15 Dec); giveaway reminder reel 16 Dec, winners reel 19 Dec. No new files in studio/raw, studio/broll, studio/screens.
+
+### Run 12 Dec 2026 (~10:47-11:15 IST, daily run)
+- LOOK: website theme (dynamoasi.com) on everything made from 11 Dec. New composition: studio/rc2/Break2.tsx + break2_build.py (haggle|angry|trial), Root in rc2/Root_break2.tsx.
+- Followers: 396 (11 Dec: 397; start 398; target 10,000). Reel median views (14 d, 22 reels): ~54.
+- SCALE: 11 Dec 1 PM "Break our AI" call-out 456 views / 368 reach / 45.2% skip / 1 share / 1 save in ~23 h = ~8.5x median (best feed reel ever) -> 3 variations made (2 scheduled + trial) and boost recommended. But 0 comments, so no challenge to answer yet.
+  Also 2x+: 11 Dec 8 PM 9:47 PM poll 125 views / 58.9% skip in ~15 h (2.3x) and 10 Dec 1 PM Press-1 141 views. Poll variation = candidate for the next run's slots.
+- Worst: 9 Dec 8 PM packers real call 27 views / 76.9% skip. Kill rule: nothing killed (no format has two flops).
+- Scheduled: 14 Dec 1 PM Reel-Break-Our-AI-Haggle (dare: get a discount; hindi-1 demo-call clip; comment your bargaining line); 14 Dec 8 PM Reel-Break-Our-AI-Angry-Customer (dare: make it lose its cool; hindi-2 clip with caller; comment your angriest line). No carousel on 14 Dec (next 15 Dec).
+- Trial (sent to Arnav, not scheduled): trial/2026-12-12/Trial-6-Which-Customer-Breaks-AI.mp4 ("every shop has that one customer", comment your customer).
+- Trial reels T1-T5: still not visible in the Instagram API data. Language test (T1 English VO vs Hindi): still pending, no numbers.
+- YouTube: 12 Dec 8 PM Short (Saturday rush) uploaded 1RK48fc8WCo, private, publish 12 Dec 8 PM IST. Still to upload: 13 Dec 8 PM (Service centre), 14 Dec 8 PM (Angry customer), 1 a day.
+- Buffer after this run: 7 scheduled (12 Dec x2, 13 Dec x3, 14 Dec x2).
+- ElevenLabs: 6 Reyaansh takes, ~530 credits; ~29,000 left at start of run.
+- fetch/jobs.txt: keep only the current day's lines (old signed URLs expire and fail the whole workflow).
+- LinkDM live: yes, keyword TRIAL.
+- Next run (13 Dec): 15 Dec 1 PM + 8 PM reels + 6 PM carousel; 16 Dec giveaway reminder reel (1 PM) + 8 PM; winners reel 19 Dec. No new files in studio/raw, studio/broll, studio/screens.
